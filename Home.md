@@ -9,7 +9,7 @@
 5. [How can I contribute](https://github.com/rsercano/mongoclient/wiki/How-can-I-contribute)
 
 ## 1. Introduction
-So far, most of the mongodb users are not satisfied mongodb management tools that is placed in the market. Some of these really expect huge amounts although they give less to end-users. 
+So far, most of the mongodb users are not satisfied mongodb management tools that is placed in the market. Some of paid management tools really expect huge amounts although they give less to end-users. 
 
 The thing set me off was [MongoDB 3.2 release](https://docs.mongodb.org/manual/release-notes/3.2/). This's one of the huge upgrades of MongoDB and most of the management tools are deprecated now, since `eval` command of mongodb is deprecated. This's not the main point of my passion, it's the world's number one **NoSQL** database. Yes you know it..
 
@@ -17,7 +17,35 @@ According to the usage statistics of databases in the world, MongoDB is the numb
 
 
 ## 2. Underlying Technologies
+At the very begining of the project I was trying to learn meteorJS. And it's all concepts especially [reactive programming](http://docs.meteor.com/#/full/reactivity) are great to creat a responsive, fast project and suit my needs. 
+Since meteorJS is capable of compiling source code into mobile, I may use this feature as well with a responsive theme. 
+
+Except all of these, more or less following technologies and frameworks are used in this project:
+* [MeteorJS](https://www.meteor.com/) as main programming language.
+* [NodeJS](https://nodejs.org/en/) as underlying technology of meteor, mongodb nodejs driver and some other great NPM packages have been used.
+* [Chimp](https://github.com/xolvio/chimp) as test suite.
+* NPM Packages: 
+  * [mongodb](https://www.npmjs.com/package/mongodb)
+  * [mongodb-backup](https://www.npmjs.com/package/mongodb-backup)
+  * [mongodb-restore](https://www.npmjs.com/package/mongodb-restore)
+* [Chosen](https://harvesthq.github.io/chosen/), for responsive, look and feel select boxes.
+* [CodeMirror](http://codemirror.net/) as query selector editor.
+* [Jquery Datatables](https://www.datatables.net/) for dump,file and connection management screens.
+* [Flot Charts](http://www.flotcharts.org/) to visualize server status.
+* [iCheck](https://github.com/fronteed/icheck), for responsive, look and feel checkboxes.
+* [Idle-timer](https://github.com/thorst/jquery-idletimer), just for fun.
+* [JsonEditor](https://github.com/josdejong/jsoneditor) as result view.
+* [AceEditor](https://ace.c9.io/) as an alternative result view.
+* [Ladda](https://github.com/hakimel/Ladda) to prevent multiple button clicks and look and feel buttons during loadings.
+* [Metis Menu](https://github.com/onokumus/metisMenu), for navigation.
+* [Pace](http://github.hubspot.com/pace/docs/welcome/), for loading on top of page.
+* [Slimscroll](http://rocha.la/jQuery-slimScroll), for nice scrolls.
+* [SweetAlert](http://t4t5.github.io/sweetalert/), for great message box dialogs.
+* [Toastr](https://github.com/CodeSeven/toastr), for notifications.
+
+
+
+
 
 
 ## 3. Installation
-
