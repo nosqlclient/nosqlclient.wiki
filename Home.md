@@ -15,6 +15,7 @@ The thing set me off was [MongoDB 3.2 release](https://docs.mongodb.org/manual/r
 
 According to the usage statistics of databases in the world, MongoDB is the number one **NoSQL** database currently. (March 2016) It's really sad that such a successful database doesn't have an sufficent management system to satisfy end-users. 
 
+At the end, I’m not trying to be a competitor to companies that are writing mongodb clients to earn money. This project is just started and will be maintened as much as I can.
 
 ## 2. Underlying Technologies
 At the very begining of the project I was trying to learn meteorJS. And it's all concepts especially [reactive programming](http://docs.meteor.com/#/full/reactivity) are great to creat a responsive, fast project. And these suit my needs. Since meteorJS is capable of compiling source code into mobile, I may use this feature as well with a responsive theme. 
@@ -42,9 +43,8 @@ Except all of these, more or less following technologies and frameworks are used
 * [SweetAlert](http://t4t5.github.io/sweetalert/), for great message box dialogs.
 * [Toastr](https://github.com/CodeSeven/toastr), for notifications.
 
-
-
-
-
-
 ## 3. Installation
+I'm planning to add compiled meteor versions for desktop, mobile and web. Until then, you can simply use a singlecommand to run mongoclient. Before you need to install [MeteorJS](https://www.meteor.com/install). Then you can execute:
+
+`meteor --port 3000`
+
