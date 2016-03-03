@@ -11,7 +11,7 @@
 ## 1. Introduction
 So far, most of the mongodb users are not satisfied mongodb management tools that is placed in the market. Some of paid management tools really expect huge amounts although they give less to end-users. 
 
-The thing set me off was [MongoDB 3.2 release](https://docs.mongodb.org/manual/release-notes/3.2/). This's one of the huge upgrades of MongoDB and most of the management tools are deprecated now, since `eval` command of mongodb is deprecated. This's not the main point of my passion, it's the world's number one **NoSQL** database. Yes you know it..
+The thing set me off was [MongoDB 3.2 release](https://docs.mongodb.org/manual/release-notes/3.2/). This's one of the huge upgrades of MongoDB and most of the management tools are deprecated now, since `eval` command of mongodb is deprecated. Well, another thing is it's the world's number one **NoSQL** database. Yes it's MongoDB..
 
 According to the usage statistics of databases in the world, MongoDB is the number one **NoSQL** database currently. (March 2016) It's really sad that such a successful database doesn't have an enough management system to satisfy end-users. 
 
