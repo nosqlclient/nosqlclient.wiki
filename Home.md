@@ -15,7 +15,6 @@ The thing set me off was [MongoDB 3.2 release](https://docs.mongodb.org/manual/r
 
 According to the usage statistics of databases in the world, MongoDB is the number one **NoSQL** database currently. (March 2016) It's really sad that such a successful database doesn't have an enough management system to satisfy end-users. 
 
-At the very begining these were my thoughts. Now I just want to give this great management tool to everyone. You don't have to struggle with shell !
 
 ## 2. Underlying Technologies
 
