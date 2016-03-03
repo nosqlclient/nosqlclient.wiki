@@ -22,7 +22,7 @@ Since meteorJS is capable of compiling source code into mobile, I may use this f
 
 Except all of these, more or less following technologies and frameworks are used in this project:
 * [MeteorJS](https://www.meteor.com/) as main programming language.
-* [NodeJS](https://nodejs.org/en/) as underlying technology of meteor, mongodb nodejs driver and some other great NPM packages have been used.
+* [NodeJS](https://nodejs.org/en/) as underlying technology of meteor, and for some NPM packages.
 * [Chimp](https://github.com/xolvio/chimp) as test suite.
 * NPM Packages: 
   * [mongodb](https://www.npmjs.com/package/mongodb)
