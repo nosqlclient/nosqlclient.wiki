@@ -5,8 +5,8 @@
 1. [Introduction](https://github.com/rsercano/mongoclient/wiki#1-introduction)
 2. [Underlying Technologies](https://github.com/rsercano/mongoclient/wiki#2-underlying-technologies)
 3. [Installation](https://github.com/rsercano/mongoclient/wiki#3-installation)
-4. [User Manual](https://github.com/rsercano/mongoclient/wiki/User_Manual)
-5. [How can I contribute](https://github.com/rsercano/mongoclient/wiki/How_can_I_contribute)
+4. [User Manual](https://github.com/rsercano/mongoclient/wiki/User-Manual)
+5. [How can I contribute](https://github.com/rsercano/mongoclient/wiki/How-can-I-contribute)
 
 ## 1. Introduction
 
