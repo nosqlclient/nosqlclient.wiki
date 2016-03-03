@@ -2,7 +2,7 @@
 
 ## Table of Contents
 
-1. [Introduction](https://github.com/rsercano/mongoclient/wiki/Home#introduction)
+1. [Introduction](https://github.com/rsercano/mongoclient/wiki#1-introduction)
 2. Underlying Technologies
 3. Installation
 4. User Manual
