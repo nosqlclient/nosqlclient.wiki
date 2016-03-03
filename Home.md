@@ -17,8 +17,7 @@ According to the usage statistics of databases in the world, MongoDB is the numb
 
 
 ## 2. Underlying Technologies
-At the very begining of the project I was trying to learn meteorJS. And it's all concepts especially [reactive programming](http://docs.meteor.com/#/full/reactivity) are great to creat a responsive, fast project and suit my needs. 
-Since meteorJS is capable of compiling source code into mobile, I may use this feature as well with a responsive theme. 
+At the very begining of the project I was trying to learn meteorJS. And it's all concepts especially [reactive programming](http://docs.meteor.com/#/full/reactivity) are great to creat a responsive, fast project. And these suit my needs. Since meteorJS is capable of compiling source code into mobile, I may use this feature as well with a responsive theme. 
 
 Except all of these, more or less following technologies and frameworks are used in this project:
 * [MeteorJS](https://www.meteor.com/) as main programming language.
