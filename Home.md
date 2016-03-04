@@ -46,7 +46,8 @@ Except all of these, more or less following technologies and frameworks are used
 ## 3. Installation
 I'm planning to add compiled meteor versions for desktop, mobile and web. Until then, you can simply use a singlecommand to run mongoclient. Before this, you need to install [MeteorJS](https://www.meteor.com/install). Then you can execute below command.
 
-`meteor`   
+`meteor`  
+ 
 this will start mongoclient, then you can navigate to `http://localhost:3000` to see the application. If your 3000 port is in use, simply provide `--port <PORT>` argument to change startup port. 
 
 
