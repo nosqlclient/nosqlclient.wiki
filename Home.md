@@ -44,7 +44,10 @@ Except all of these, more or less following technologies and frameworks are used
 * [Toastr](https://github.com/CodeSeven/toastr), for notifications.
 
 ## 3. Installation
-I'm planning to add compiled meteor versions for desktop, mobile and web. Until then, you can simply use a singlecommand to run mongoclient. Before you need to install [MeteorJS](https://www.meteor.com/install). Then you can execute:
+I'm planning to add compiled meteor versions for desktop, mobile and web. Until then, you can simply use a singlecommand to run mongoclient. Before this, you need to install [MeteorJS](https://www.meteor.com/install). Then you can execute:
 
-`meteor --port 3000`
+<p align="center">
+  `meteor --port 3000`
+</p>
+                                            
 
