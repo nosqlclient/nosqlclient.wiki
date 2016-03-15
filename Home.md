@@ -55,7 +55,16 @@ Afterwards, you can navigate `http://localhost:3000` to see the application. If 
 
 ## 3.2. Desktop Portables
 You don't need to install anything to use mongoclient as a desktop application on **Windows**, **Linux** or even on **Mac**.
-Simply navigate to [latest release](https://github.com/rsercano/mongoclient/releases/latest) page and download your portable edition. (x86 and x64 architectures are available for Linux and Windows) 
+Simply navigate to [latest release](https://github.com/rsercano/mongoclient/releases/latest) page and download your portable edition. (x86 and x64 architectures are available for Linux and Windows)
+
+### Version 1.0.0
+* [Linux x64](https://github.com/rsercano/mongoclient/releases/download/1.0.0/linux-portable-x64.zip)
+* [Linux x86](https://github.com/rsercano/mongoclient/releases/download/1.0.0/linux-portable-x86.32-bit.zip)
+* [Windows x64](https://github.com/rsercano/mongoclient/releases/download/1.0.0/windows-portable-x64.zip)
+* [Windows x86](https://github.com/rsercano/mongoclient/releases/download/1.0.0/windows-portable-x86.32.bit.zip)
+* [OSx](https://github.com/rsercano/mongoclient/releases/download/1.0.0/osx-portable.zip)
+
+
 
 
                                       
