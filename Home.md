@@ -5,6 +5,8 @@
 1. [Introduction](https://github.com/rsercano/mongoclient/wiki#1-introduction)
 2. [Underlying Technologies](https://github.com/rsercano/mongoclient/wiki#2-underlying-technologies)
 3. [Installation](https://github.com/rsercano/mongoclient/wiki#3-installation)
+3.1. [Compile From Source](https://github.com/rsercano/mongoclient/wiki#31-compile-from-source)
+3.1. [Desktop Portables](https://github.com/rsercano/mongoclient/wiki#31-compile-from-source)
 4. [User Manual](https://github.com/rsercano/mongoclient/wiki/User-Manual)<br/>
 4.1. [Query Execution](https://github.com/rsercano/mongoclient/wiki/User-Manual#41-query-execution)<br/>
 4.2. [Settings](https://github.com/rsercano/mongoclient/wiki/User-Manual#42-settings)
@@ -46,10 +48,14 @@ Except all of these, more or less following technologies and frameworks are used
 * [Toastr](https://github.com/CodeSeven/toastr), for notifications.
 
 ## 3. Installation
-I'm planning to add compiled meteor versions for desktop, mobile and web. Until then, A simple `meteor` command execution in the directory that you've downloaded the repository, makes it work. Of course, you need to install [MeteorJS](https://www.meteor.com/install) before trying to execute.
+
+## 3.1. Compile From Source (Browser Edition)
+You need to install [MeteorJS](https://www.meteor.com/install) before trying to compile.
 Afterwards, you can navigate `http://localhost:3000` to see the application. If your 3000 port is in use, simply provide `--port <PORT>` argument to change startup port. 
 
+## 3.2. Desktop Portables
+You don't need to install anything to use mongoclient as a desktop application on Windows, **Linux** or **even** on **Mac**.
+Simply navigate to [latest release](https://github.com/rsercano/mongoclient/releases/latest) page and download your portable edition. (x86 and x64 architectures are available for Linux and Windows) 
 
 
                                       
-
