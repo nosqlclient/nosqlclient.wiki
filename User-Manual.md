@@ -11,6 +11,7 @@ And every selector has autocompletion if you enable it from the **Settings**.
 Unfortunately, currently you need to provide a valid **JSON** to query your documents at the selectors of all queries (if exist). You can use string to query **ISODate** and **ObjectIDs**. Current date format information is held under selectors. Soon, querying documents for the date and other mongodb objects, will be much easier, but currently that's the only way. 
 
 Last 20 queries for every collection on each connection is reachable by the **history button** that's placed at the right upper corner. Also you can choose to see results in aceeditor or jsoneditor by **switch result view button** that's placed near the history button. 
+
 ![3](http://mongoclient.com/img/manual/3.png) (This's how they look like)
 
 Almost every query template has options, such as **projection, max, limit** etc.
