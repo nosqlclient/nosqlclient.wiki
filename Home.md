@@ -50,8 +50,7 @@ Except all of these, more or less following technologies and frameworks are used
 ## 3. Installation
 
 ## 3.1. Compile From Source (Browser Edition)
-You need to install [MeteorJS](https://www.meteor.com/install) before trying to compile.
-Afterwards, you can navigate `http://localhost:3000` to see the application. If your 3000 port is in use, simply provide `--port <PORT>` argument to change startup port. 
+You need to install [MeteorJS](https://www.meteor.com/install) before trying to compile. A simple `meteor` command at the directory that you've downloaded into will make it work, afterwards you can navigate `http://localhost:3000` to see the application. If your 3000 port is in use, simply provide `--port <PORT>` argument to change startup port. 
 
 ## 3.2. Desktop Portables
 You don't need to install anything to use mongoclient as a desktop application on **Windows**, **Linux** or even on **Mac**.
