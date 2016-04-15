@@ -1,4 +1,4 @@
-**Mongoclient** is a great way to manage mongoDB. To give you a brief background information; there's a lot of great tool to manage mongoDB, but none does not meet most of our requests. **Mongoclient** emphasis on end user's requests and gives them to use full capabilities of modern browsers (mobile as well) without struggling with shell commands, it also uses greatly visualized charts to show server status. If offers a responsive, fast interface to manage whole your database. 
+**Mongoclient** is a simple way to manage mongoDB. To give you a brief background information; there's a lot of great tool to manage mongoDB, but none does not meet most of our requests. **Mongoclient** emphasis on end user's requests and gives them to use full capabilities of modern browsers (mobile as well) without struggling with shell commands, it also uses greatly visualized charts to show server status. If offers a responsive, fast interface to manage whole your database. 
 
 ## Table of Contents
 
