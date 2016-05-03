@@ -60,7 +60,7 @@ To summarize:
 4. Execute command `meteor --port 3000` (Port is optional)
 5. Navigate **localhost:3000** from your browser 
 
-> If you encounter any issue with iron:router, simply execute **meteor update iron:middleware-stack** command on the directory of mongoclient as mentioned in #67
+> If you encounter any issue with iron:router, simply execute **meteor update iron:middleware-stack** command on the directory of mongoclient as mentioned in issue #67
 
 ## 3.2. Desktop Portables
 You don't need to install anything to use mongoclient as a desktop application on **Windows**, **Linux** or even on **Mac**.
