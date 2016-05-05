@@ -6,6 +6,7 @@
 2. [Underlying Technologies](https://github.com/rsercano/mongoclient/wiki#2-underlying-technologies)
 3. [Installation](https://github.com/rsercano/mongoclient/wiki#3-installation)<br/>
 3.1. [Compile From Source](https://github.com/rsercano/mongoclient/wiki#31-compile-from-source-browser-edition)<br/>
+3.1.1. [Base URL Path](https://github.com/rsercano/mongoclient/wiki#311-base-url-path)<br/>
 3.2. [Desktop Portables](https://github.com/rsercano/mongoclient/wiki#32-desktop-portables)
 4. [User Manual](https://github.com/rsercano/mongoclient/wiki/User-Manual)<br/>
 4.1. [Query Execution](https://github.com/rsercano/mongoclient/wiki/User-Manual#41-query-execution)<br/>
@@ -61,6 +62,11 @@ To summarize:
 5. Navigate **localhost:3000** from your browser 
 
 > If you encounter any issue with iron:router, simply execute **meteor update iron:middleware-stack** command on the directory of mongoclient as mentioned in issue #67
+
+### 3.1.1. Base URL Path
+If you want to make **mongoclient** work at other base URL than root, simply you can set `ROOT_URL` environment variable.
+
+For example: `export ROOT_URL=http://localhost:3000/mongoclient`. Have a look at [#68](https://github.com/rsercano/mongoclient/issues/68) to see the details. 
 
 ## 3.2. Desktop Portables
 You don't need to install anything to use mongoclient as a desktop application on **Windows**, **Linux** or even on **Mac**.
