@@ -64,7 +64,7 @@ To summarize:
 > If you encounter any issue with iron:router, simply execute **meteor update iron:middleware-stack** command on the directory of mongoclient as mentioned in issue #67
 
 ### 3.1.1. Base URL Path
-If you want to make **mongoclient** work at other base URL than root `(/)`, simply you can set `ROOT_URL` environment variable.
+If you want to make **mongoclient** work at other base URL than root `/`, simply you can set `ROOT_URL` environment variable.
 
 For example: `export ROOT_URL=http://localhost:3000/mongoclient`. Have a look at [#68](https://github.com/rsercano/mongoclient/issues/68) to see the details. 
 
