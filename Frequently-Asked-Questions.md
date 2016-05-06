@@ -4,7 +4,8 @@
 2. [How Mongoclient interprets ObjectIDs and ISODates ?](https://github.com/rsercano/mongoclient/wiki/Frequently-Asked-Questions/#2-how-mongoclient-interprets-objectids-and-isodates-)
 3. [How to prevent Mongoclient's conversion for ObjectIDs and ISODates ?](https://github.com/rsercano/mongoclient/wiki/Frequently-Asked-Questions/#3-how-to-prevent-mongoclients-conversion-for-objectids-and-isodates-)
 4. [Can I manage admin database instead of connected database for admin queries ?](https://github.com/rsercano/mongoclient/wiki/Frequently-Asked-Questions/#4-can-i-manage-admin-database-instead-of-connected-database-for-admin-queries-)
-4. [Can I manage admin database users instead of connected database's ?](https://github.com/rsercano/mongoclient/wiki/Frequently-Asked-Questions/#5-can-i-manage-admin-database-users-instead-of-connected-databases-)
+5. [Can I manage admin database users instead of connected database's ?](https://github.com/rsercano/mongoclient/wiki/Frequently-Asked-Questions/#5-can-i-manage-admin-database-users-instead-of-connected-databases-)
+6. [How can I see my past queries ?](https://github.com/rsercano/mongoclient/wiki/Frequently-Asked-Questions/#6-how-can-i-see-my-past-queries-)
 
 ### 1. How to select only specific fields for find/findOne queries ?
 **Projection** (selecting specific fields) is an option for `find` and `findOne` queries. If you choose `find/findOne` query, you'll see a section named as `options` which includes `project` option. After selecting `project` you'll be able to set your projection JSON to a new field.`{"myField":0,"myOtherField":1}`
@@ -20,6 +21,10 @@ Yes, it's simple as checking/unchecking a checkbox that's placed at right upper 
 
 ### 5. Can I manage admin database users instead of connected database's ?
 Yes, same way as 4. 
+
+### 6. How can I see my past queries ?
+Every query (find/update etc) has history for every collection. This can be reached by right upper corner history button. (Only 20 past queries are being held)
+Buttons look like: ![3](http://mongoclient.com/img/manual/3.png)
 
 
 
