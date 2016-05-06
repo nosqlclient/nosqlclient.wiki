@@ -1,8 +1,8 @@
 ## 6. Frequently Asked Questions
 
-1. [How to select only specific fields for find/findOne queries](https://github.com/rsercano/mongoclient/wiki/Frequently-Asked-Questions/#1-how-to-select-only-specific-fields-for-findfindone-queries-)
-2. [How Mongoclient interprets ObjectIDs and ISODates](https://github.com/rsercano/mongoclient/wiki/Frequently-Asked-Questions/#2-how-mongoclient-interprets-objectids-and-isodates-)
-3. [How to prevent Mongoclient's conversion for ObjectIDs and ISODates](https://github.com/rsercano/mongoclient/wiki/Frequently-Asked-Questions/#3-how-to-prevent-mongoclients-conversion-for-objectids-and-isodates-)
+1. [How to select only specific fields for find/findOne queries ?](https://github.com/rsercano/mongoclient/wiki/Frequently-Asked-Questions/#1-how-to-select-only-specific-fields-for-findfindone-queries-)
+2. [How Mongoclient interprets ObjectIDs and ISODates ?](https://github.com/rsercano/mongoclient/wiki/Frequently-Asked-Questions/#2-how-mongoclient-interprets-objectids-and-isodates-)
+3. [How to prevent Mongoclient's conversion for ObjectIDs and ISODates ?](https://github.com/rsercano/mongoclient/wiki/Frequently-Asked-Questions/#3-how-to-prevent-mongoclients-conversion-for-objectids-and-isodates-)
 4. [Can I manage admin database instead of connected database for admin queries ?](https://github.com/rsercano/mongoclient/wiki/Frequently-Asked-Questions/#4-can-i-manage-admin-database-instead-of-connected-database-for-admin-queries-)
 4. [Can I manage admin database users instead of connected database's ?](https://github.com/rsercano/mongoclient/wiki/Frequently-Asked-Questions/#5-can-i-manage-admin-database-users-instead-of-connected-databases-)
 
