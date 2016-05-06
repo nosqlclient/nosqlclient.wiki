@@ -23,8 +23,7 @@ Yes, it's simple as checking/unchecking a checkbox that's placed at right upper 
 Yes, same way as 4. 
 
 ### 6. How can I see my past queries ?
-Every query (find/update etc) has history for every collection. This can be reached by right upper corner history button. (Only 20 past queries are being held)
-Buttons look like: ![3](http://mongoclient.com/img/manual/3.png)
+Every query (find/update etc) has history for every collection. This can be reached by right upper corner history button. (Only 20 past queries are being held) Buttons look like: ![3](http://mongoclient.com/img/manual/3.png)
 
 
 
