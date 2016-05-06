@@ -12,6 +12,7 @@
 4.1. [Query Execution](https://github.com/rsercano/mongoclient/wiki/User-Manual#41-query-execution)<br/>
 4.2. [Settings](https://github.com/rsercano/mongoclient/wiki/User-Manual#42-settings)
 5. [How can I contribute](https://github.com/rsercano/mongoclient/wiki/How-can-I-contribute)
+6. [FAQ](https://github.com/rsercano/mongoclient/wiki/Frequently-Asked-Questions#6-frequently-asked-questions)
 
 ## 1. Introduction
 So far, most of the mongodb users are not satisfied mongodb management tools that is placed in the market. Some of paid management tools really expect huge amounts although they give less to end-users. 
