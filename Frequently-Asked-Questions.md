@@ -27,6 +27,6 @@ Yes, same way as 4.
 Every query (find/update etc) has history for every collection. This can be reached by right upper corner history button. (Only 20 past queries are being held) Buttons look like: ![3](http://mongoclient.com/img/manual/3.png)
 
 ### 7. Does Mongoclient apply connection pooling strategy ?
-Yes, for more info you can have a look at [here](https://mongodb.github.io/node-mongodb-native/driver-articles/mongoclient.html#mongoclient-connection-pooling)
+Yes, for more info you can have a look at [here](https://mongodb.github.io/node-mongodb-native/driver-articles/mongoclient.html#mongoclient-connection-pooling) (NodeJS driver explanation of connection pooling)
 
 
