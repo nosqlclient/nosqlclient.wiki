@@ -16,7 +16,7 @@ Mongoclient simply converts mongodb specific fields (`ObjectID` and `ISODate`) i
 You can simply uncheck the checkboxes placed at the right upper corner of queries. There are two checkboxes, one of them lets you to manage conversion of `ObjectID` and the other one for `ISODate`.
 
 ### 4. Can I manage admin database instead of connected database for admin queries ?
-Yes, it's simple as checking/unchecking a checkbox that's placed at right upper corner for admin queries.
+Yes, it's simple as checking/unchecking a checkbox that's placed at right upper corner for admin queries. `Checked = Execute on admin`
 
 ### 5. Can I manage admin database users instead of connected database's ?
 Yes, same way as 4. 
