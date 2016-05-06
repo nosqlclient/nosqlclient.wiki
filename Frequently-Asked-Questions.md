@@ -1,23 +1,21 @@
 ## 6. Frequently Asked Questions
 
-**1. How to select only specific fields for find/findOne queries ?**
+1. [How to select only specific fields for find/findOne queries](https://github.com/rsercano/mongoclient/wiki/Frequently-Asked-Questions/#1-how-to-select-only-specific-fields-for-findfindone-queries-)
+2. [How Mongoclient interprets ObjectIDs and ISODates](https://github.com/rsercano/mongoclient/wiki/Frequently-Asked-Questions/#2-how-mongoclient-interprets-objectids-and-isodates-)
 
+### 1. How to select only specific fields for find/findOne queries ?
 **Projection** (selecting specific fields) is an option for `find` and `findOne` queries. If you choose `find/findOne` query, you'll see a section named as `options` which includes `project` option. After selecting `project` you'll be able to set your projection JSON to a new field.`{"myField":0,"myOtherField":1}`
 
-**2. How Mongoclient interprets ObjectIDs and ISODates ?**
+### 2. How Mongoclient interprets ObjectIDs and ISODates ?
+Mongoclient simply converts mongodb specific fields (`ObjectID` and `ISODate`) into strings after a successful query execution, and uses same strategy while using a valid `ObjectID` or `ISODate` on query to convert them into mongodb specific fields. So, you can simply use strings to query these fields.
 
-Mognoclient simply converts mongodb specific fields (`ObjectID` and `ISODate`) into strings after a successful query execution, and uses same strategy while using a valid `ObjectID` or `ISODate` on query to convert them into mongodb specific fields. So, you can simply use strings to query these fields.
-
-**3. How to prevent Mongoclient's conversion for ObjectIDs and ISODates ?**
-
+### 3. How to prevent Mongoclient's conversion for ObjectIDs and ISODates ?
 You can simply uncheck the checkboxes placed at the right upper corner of queries. There are two checkboxes, one of them lets you to manage conversion of `ObjectID` and the other one for `ISODate`.
 
-**4. Can I manage admin database instead of connected database for admin queries ?**
-
+### 4. Can I manage admin database instead of connected database for admin queries ?
 Yes, it's simple as checking/unchecking a checkbox that's placed at right upper corner for admin queries.
 
-**5. Can I manage admin database users instead of connected database's ?**
-
+### 5. Can I manage admin database users instead of connected database's ?
 Yes, same way as 4. 
 
 
