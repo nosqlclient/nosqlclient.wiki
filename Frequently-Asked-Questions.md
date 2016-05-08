@@ -7,6 +7,7 @@
 5. [Can I manage admin database users instead of connected database's ?](https://github.com/rsercano/mongoclient/wiki/Frequently-Asked-Questions/#5-can-i-manage-admin-database-users-instead-of-connected-databases-)
 6. [How can I see my past queries ?](https://github.com/rsercano/mongoclient/wiki/Frequently-Asked-Questions/#6-how-can-i-see-my-past-queries-) 
 7. [Does Mongoclient apply connection pooling strategy ?](https://github.com/rsercano/mongoclient/wiki/Frequently-Asked-Questions/#7-does-mongoclient-apply-connection-pooling-strategy-)
+8- [How do I use autocompletion ?]()
 
 ### 1. How to select only specific fields for find/findOne queries ?
 **Projection** (selecting specific fields) is an option for `find` and `findOne` queries. If you choose `find/findOne` query, you'll see a section named as `options` which includes `project` option. After selecting `project` you'll be able to set your projection JSON to a new field.`{"myField":0,"myOtherField":1}`
@@ -29,4 +30,5 @@ Every query (find/update etc) has history for every collection. This can be reac
 ### 7. Does Mongoclient apply connection pooling strategy ?
 Yes, for more info you can have a look at [here](https://mongodb.github.io/node-mongodb-native/driver-articles/mongoclient.html#mongoclient-connection-pooling) (NodeJS driver explanation of connection pooling)
 
-
+### 8. How do I use autocompletion ?
+First of all, make sure you've enabled the autocompletion feature from settings page. Afterwards, you can use autocompletion on `selectors` by `CTRL+SPACE` buttons combination. 
