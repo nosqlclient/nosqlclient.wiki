@@ -5,4 +5,4 @@ Furthermore, if you have any feature request, please create an issue and I will 
 For any bug you've found, simply create an issue as well. 
 
 ## 5.1. Code Contribution
-I will evaluate every pull or feature request opened as issue. 
+Currently I'm looking for a taemmate, please send me a mail to ozdemirsercan27@gmail.com
