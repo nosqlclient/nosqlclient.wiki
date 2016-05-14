@@ -24,7 +24,7 @@ According to the usage statistics of databases in the world, MongoDB is the numb
 At the end, I’m not trying to be a competitor to companies that are writing mongodb clients to earn money. This project is just started and will be maintened as much as I can.
 
 ## 2. Underlying Technologies
-At the very begining of the project I was trying to learn meteorJS. And it's all concepts especially [reactive programming](http://docs.meteor.com/#/full/reactivity) are great to creat a responsive, fast project. And these suit my needs. Since meteorJS is capable of compiling source code into mobile, I may use this feature as well with a responsive theme. 
+At the very begining of the project I was trying to learn meteorJS. And it's all concepts especially [reactive programming](http://docs.meteor.com/#/full/reactivity) are great to creat a responsive, fast project. And these suit my needs. Since meteorJS is capable of compiling source code into mobile, I may use this feature as well with a responsive theme. Mongoclient uses [INSPINA](https://wrapbootstrap.com/theme/inspinia-responsive-admin-theme-WB0R5L90S) theme, and will buy it's extended license very soon
 
 Except all of these, more or less following technologies and frameworks are used in this project:
 * [MeteorJS](https://www.meteor.com/) as main programming language.
