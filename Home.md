@@ -34,6 +34,8 @@ Except all of these, more or less following technologies and frameworks are used
   * [mongodb](https://www.npmjs.com/package/mongodb)
   * [mongodb-backup](https://www.npmjs.com/package/mongodb-backup)
   * [mongodb-restore](https://www.npmjs.com/package/mongodb-restore)
+  * [cheerio](https://www.npmjs.com/package/cheerio)
+  * [winston](https://www.npmjs.com/package/winston)
 * [Chosen](https://harvesthq.github.io/chosen/), for responsive, look and feel select boxes.
 * [CodeMirror](http://codemirror.net/) as query selector editor.
 * [Jquery Datatables](https://www.datatables.net/) for dump,file and connection management screens.
