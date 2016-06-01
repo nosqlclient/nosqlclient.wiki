@@ -1,5 +1,5 @@
 ## Donators
-1. [Hakan Kocabaş](https://tr.linkedin.com/in/hakan-kocabas-77303234/tr) - **$10**
+1. [Hakan Kocabaş](https://tr.linkedin.com/in/hakan-kocabas-77303234) - **$10**
 2. Christopher Damour - **$5**
 3. Zachary Ng'Ang'A - **$10**
 4. Serkan Algül - **$1**
