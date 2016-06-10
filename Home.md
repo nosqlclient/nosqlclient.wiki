@@ -31,7 +31,7 @@ At the very begining of the project I was trying to learn meteorJS. And it's all
 Except all of these, more or less following technologies and frameworks are used in this project:
 * [MeteorJS](https://www.meteor.com/) as main programming language.
 * [NodeJS](https://nodejs.org/en/) as underlying technology of meteor, and for some NPM packages.
-* [Chimp](https://github.com/xolvio/chimp) as test suite.
+* [Chimp](https://github.com/xolvio/chimp) as test suite. (Not yet written)
 * NPM Packages: 
   * [mongodb](https://www.npmjs.com/package/mongodb)
   * [mongodb-backup](https://www.npmjs.com/package/mongodb-backup)
