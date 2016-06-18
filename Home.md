@@ -79,11 +79,11 @@ For example: `export ROOT_URL=http://localhost:3000/mongoclient`. Have a look at
 Mongoclient has a very simple basic authentication implementation, if you want to protect your app. To enable authentication, you have to set below environment variables.
 
 **To enable authentication:**
-```export MONGOCLIENT_AUTH=true```
+```export MONGOCLIENT_AUTH=true```    
 **Username:**
-```export MONGOCLIENT_USERNAME=sercan```
+```export MONGOCLIENT_USERNAME=sercan```    
 **Password:**
-```export MONGOCLIENT_PASSWORD=123456```
+```export MONGOCLIENT_PASSWORD=123456```    
 
 Then when you compile your app with `meteor` command, it will ask you to enter above credentials. Don't forget most of the browsers caches these basic authentication credentials, since they work with **Authorization** header.
 
