@@ -80,10 +80,8 @@ Mongoclient has a very simple basic authentication implementation, if you want t
 
 **To enable authentication:**
 ```export MONGOCLIENT_AUTH=true```
-
 **Username:**
 ```export MONGOCLIENT_USERNAME=sercan```
-
 **Password:**
 ```export MONGOCLIENT_PASSWORD=123456```
 
