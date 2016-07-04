@@ -10,6 +10,7 @@
 3.1. [Compile From Source](https://github.com/rsercano/mongoclient/wiki#31-compile-from-source-browser-edition)<br/>
 3.1.1. [Setting Base URL Path](https://github.com/rsercano/mongoclient/wiki#311-base-url-path)<br/>
 3.1.2. [Authentication](https://github.com/rsercano/mongoclient/wiki#312-authentication)<br/>
+3.1.3. [Health Check](https://github.com/rsercano/mongoclient/wiki#313-health-check)<br/>
 3.2. [Desktop Portables](https://github.com/rsercano/mongoclient/wiki#32-desktop-portables)
 4. [User Manual](https://github.com/rsercano/mongoclient/wiki/User-Manual)<br/>
 4.1. [Query Execution](https://github.com/rsercano/mongoclient/wiki/User-Manual#41-query-execution)<br/>
@@ -86,6 +87,9 @@ Mongoclient has a very simple basic authentication implementation, if you want t
 ```export MONGOCLIENT_PASSWORD=123456```    
 
 Then when you compile your app with `meteor` command, it will ask you to enter above credentials. Don't forget most of the browsers caches these basic authentication credentials, since they work with **Authorization** header.
+
+### 3.1.3. Health Check
+Mongoclient has a simple health check url (Thanks to [DrSmirnov](https://github.com/DrSmirnov)). You can simply navigate to ```http(s)://root_url:3000/healthcheck```, to see if Mongoclient is up and running.
 
 ## 3.2. Desktop Portables
 You don't need to install anything to use mongoclient as a desktop application on **Windows**, **Linux** or even on **Mac**.
