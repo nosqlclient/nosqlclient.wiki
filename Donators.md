@@ -6,7 +6,7 @@
 5. Umut Toker - **$2**
 6. Rajiv Thota - **$5**
 7. Andrea Bettich - **$15**
-8. Andrew Phillips - **$100** (Much appreciated)
+8. Andrew Phillips - **$100** (Thanks !)
 
 ***
   
