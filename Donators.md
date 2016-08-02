@@ -11,9 +11,10 @@
 9. Oliver Blakeman - **$20**
 10. Jack Broadway - **$5**
 11. Amal Alkhamis - **$5**
+12. Andrei Marinescu - **$20**
 
 ***
   
-Total **$198**. Goal **$1000** for the [INSPINA theme](https://wrapbootstrap.com/theme/inspinia-responsive-admin-theme-WB0R5L90S)
+Total **$218**. Goal **$1000** for the [INSPINA theme](https://wrapbootstrap.com/theme/inspinia-responsive-admin-theme-WB0R5L90S)
 
 Thank you very much for your donations, It's really appreciated !
