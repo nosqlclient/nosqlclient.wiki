@@ -13,6 +13,7 @@
 11. Amal Alkhamis - **$5**
 12. Andrei Marinescu - **$20**
 13. Сыров Александр - **$10**
+14. AMAL ALKHAMIS - **$5**
 
 ***
   
