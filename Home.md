@@ -66,6 +66,7 @@ To summarize:
 1. Install [MeteorJS](https://www.meteor.com/) (It supports all platforms)
 2. Download [latest source of Mongoclient](https://github.com/rsercano/mongoclient/archive/master.zip)
 3. Unzip and navigate into **mongoclient-master**
+5. Execute command `meteor npm install`
 4. Execute command `meteor --port 3000` (Port is optional)
 5. Navigate **localhost:3000** from your browser 
 
