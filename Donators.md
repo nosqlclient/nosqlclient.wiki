@@ -15,9 +15,10 @@
 13. Сыров Александр - **$10**
 14. AMAL ALKHAMIS - **$5**
 15. [Muthu Subramanian K](https://www.linkedin.com/in/muthusuba) - **$50** (Thank you !)
+16. Jack Broadway - **$5**
 
 ***
   
-Total **$283**. Goal **$1000** for the [INSPINA theme](https://wrapbootstrap.com/theme/inspinia-responsive-admin-theme-WB0R5L90S)
+Total **$288**. Goal **$1000** for the [INSPINA theme](https://wrapbootstrap.com/theme/inspinia-responsive-admin-theme-WB0R5L90S)
 
 Thank you very much for your donations, they're really appreciated !
