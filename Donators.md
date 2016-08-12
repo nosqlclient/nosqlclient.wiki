@@ -6,7 +6,7 @@
 5. Umut Toker - **$2**
 6. Rajiv Thota - **$5**
 7. Andrea Bettich - **$15**
-8. Andrew Phillips - **$100** (Thanks !)
+8. Andrew Phillips - **$100**
 9. James Blandford Software - **$20**
 9. Oliver Blakeman - **$20**
 10. Jack Broadway - **$5**
@@ -14,7 +14,7 @@
 12. Andrei Marinescu - **$20**
 13. Сыров Александр - **$10**
 14. AMAL ALKHAMIS - **$5**
-15. [Muthu Subramanian K](https://www.linkedin.com/in/muthusuba) - **$50** (Thank you !)
+15. [Muthu Subramanian K](https://www.linkedin.com/in/muthusuba) - **$50** 
 16. Jack Broadway - **$5**
 
 ***
