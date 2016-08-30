@@ -7,7 +7,7 @@
 1. [Introduction](https://github.com/rsercano/mongoclient/wiki#1-introduction)
 2. [Underlying Technologies](https://github.com/rsercano/mongoclient/wiki#2-underlying-technologies)
 3. [Installation](https://github.com/rsercano/mongoclient/wiki#3-installation)<br/>
-3.1. [Compile From Source](https://github.com/rsercano/mongoclient/wiki#31-compile-from-source-browser-edition)<br/>
+3.1. [Compile From Source (Browser Edition)](https://github.com/rsercano/mongoclient/wiki#31-compile-from-source-browser-edition)<br/>
 3.1.1. [Setting Base URL Path](https://github.com/rsercano/mongoclient/wiki#311-base-url-path)<br/>
 3.1.2. [Authentication](https://github.com/rsercano/mongoclient/wiki#312-authentication)<br/>
 3.1.3. [Health Check](https://github.com/rsercano/mongoclient/wiki#313-health-check)<br/>
