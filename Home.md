@@ -57,6 +57,7 @@ Except all of these, more or less following technologies and frameworks are used
 * [Toastr](https://github.com/CodeSeven/toastr), for notifications.
 
 ## 3. Installation
+Mongoclient's all desktop distributions are portables, that means you can simply double click Mongoclient application to execute it. 
 
 ## 3.1. Compile From Source (Browser Edition)
 You need to install [MeteorJS](https://www.meteor.com/install) before trying to compile. A simple `meteor` command at the directory that you've downloaded into will make it work, afterwards you can navigate `http://localhost:3000` to see the application. If your 3000 port is in use, simply provide `--port <PORT>` argument to change startup port. 
