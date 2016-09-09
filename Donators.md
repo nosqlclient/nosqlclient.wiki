@@ -19,9 +19,10 @@
 17. Anna Szodyne Voros - **$10**
 18. John Farmer - **$5**
 20. Yassine Alouini - **$5**
+21. Damien Oliny - **$25**
 
 ***
   
-Total **$308**. Goal **$1000** for the [INSPINA theme](https://wrapbootstrap.com/theme/inspinia-responsive-admin-theme-WB0R5L90S)
+Total **$333**. Goal **$1000** for the [INSPINA theme](https://wrapbootstrap.com/theme/inspinia-responsive-admin-theme-WB0R5L90S)
 
 Thank you very much for your donations, they're really appreciated !
