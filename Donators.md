@@ -20,9 +20,10 @@
 18. John Farmer - **$5**
 20. Yassine Alouini - **$5**
 21. Damien Oliny - **$25**
+22. Whitlock Consulting - **$10**
 
 ***
   
-Total **$333**. Goal **$1000** for the [INSPINA theme](https://wrapbootstrap.com/theme/inspinia-responsive-admin-theme-WB0R5L90S)
+Total **$343**. Goal **$1000** for the [INSPINA theme](https://wrapbootstrap.com/theme/inspinia-responsive-admin-theme-WB0R5L90S)
 
 Thank you very much for your donations, they're really appreciated !
