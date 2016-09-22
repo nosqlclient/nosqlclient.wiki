@@ -8,7 +8,6 @@
 6. [How can I see my past queries ?](https://github.com/rsercano/mongoclient/wiki/Frequently-Asked-Questions/#6-how-can-i-see-my-past-queries-) 
 7. [Does Mongoclient apply connection pooling strategy ?](https://github.com/rsercano/mongoclient/wiki/Frequently-Asked-Questions/#7-does-mongoclient-apply-connection-pooling-strategy-)
 8. [How do I use autocompletion ?](https://github.com/rsercano/mongoclient/wiki/Frequently-Asked-Questions/#8-how-do-i-use-autocompletion-)
-9. [It keeps throwing not valid json syntax error, what's wrong ?](https://github.com/rsercano/mongoclient/wiki/Frequently-Asked-Questions/#9-it-keeps-throwing-not-valid-json-syntax-error-whats-wrong-)
 10. [Selector ???]
 (https://github.com/rsercano/mongoclient/wiki/Frequently-Asked-Questions/#10-selector-)
 
@@ -36,10 +35,7 @@ Yes, for more info you can have a look at [here](https://mongodb.github.io/node-
 ### 8. How do I use autocompletion ?
 First of all, make sure you've enabled the autocompletion feature from settings page. Afterwards, you can use autocompletion on `selectors` by `CTRL+SPACE` buttons combination. 
 
-### 9. It keeps throwing not valid json syntax error, what's wrong ?
-The best shot of solution is putting whole your json into a jsonlint validator (there are a lot in the web) and check what's wrong with it. But probably you don't provide double quotes around your json keys and values.
+### 9. Selector ???
+Selectors are just simple query sentences with a syntax as below. For example:
 
-### 10. Selector ???
-Selectors are just simple query sentences with a full valid JSON syntax. For example:
-
-`{"myField":"myFieldValue","myOtherField":{"$regex":"myRegexValue"}}`
+`{myField:"myFieldValue",myOtherField:{$regex:"myRegexValue"}}`
