@@ -28,4 +28,4 @@
   
 Total **$350**. Goal **$1000** for the [INSPINA theme](https://wrapbootstrap.com/theme/inspinia-responsive-admin-theme-WB0R5L90S)
 
-Thank you very much for your donations, they're really appreciated !
+Thank you very much for your donations, really appreciated !
