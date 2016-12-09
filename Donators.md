@@ -24,9 +24,9 @@
 23. Cristhian Cueva Parejas - **$5**
 24. Fabio Massimo Grasso - **$2**
 24. Tian Zhizhi - **$50** (Thanks !)
-
+25. Ulrich Romahn - **$20**
 ***
   
-Total **$400**. Goal **$1000** for the [INSPINA theme](https://wrapbootstrap.com/theme/inspinia-responsive-admin-theme-WB0R5L90S)
+Total **$420**. Goal **$1000** for the [INSPINA theme](https://wrapbootstrap.com/theme/inspinia-responsive-admin-theme-WB0R5L90S)
 
 Thank you very much for your donations, really appreciated !
