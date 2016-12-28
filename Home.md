@@ -98,9 +98,9 @@ You don't need to install anything to use mongoclient as a desktop application o
 Simply navigate to [latest release](https://github.com/rsercano/mongoclient/releases/latest) page and download your portable edition. (x86 and x64 architectures are available for Linux and Windows)
 
 ### Latest Version
-* [Linux x64](https://github.com/rsercano/mongoclient/releases/download/1.3.0/linux-portable-x64.zip)
-* [Windows x64](https://github.com/rsercano/mongoclient/releases/download/1.3.0/windows-portable-x64.zip)
-* [OSx](https://github.com/rsercano/mongoclient/releases/download/1.3.0/osx-portable.zip)
+* [Linux x64](https://github.com/rsercano/mongoclient/releases/download/1.5.0/linux-portable-x64.zip)
+* [Windows x64](https://github.com/rsercano/mongoclient/releases/download/1.5.0/windows-portable-x64.zip)
+* [OSx](https://github.com/rsercano/mongoclient/releases/download/1.5.0/osx-portable.zip)
 
 
 
