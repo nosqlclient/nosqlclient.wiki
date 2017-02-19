@@ -25,7 +25,8 @@
 24. Fabio Massimo Grasso - **$2**
 24. Tian Zhizhi - **$50** (Thanks !)
 25. Ulrich Romahn - **$20**
+26. Matthew Welke - **$20**
   
-Total **$420**. Goal **$1000** for the [INSPINA theme](https://wrapbootstrap.com/theme/inspinia-responsive-admin-theme-WB0R5L90S)
+Total **$440**. Goal **$1000** for the [INSPINA theme](https://wrapbootstrap.com/theme/inspinia-responsive-admin-theme-WB0R5L90S)
 
 Thank you very much for your donations, really appreciated !
